@@ -151,8 +151,10 @@ At minimum, your app must be made of the following components (UI - Tree: [ui-tr
 
 ```html
 <App />
-<header />
-<form />
+<!-- prettier-ignore -->
+<Header />
+<!-- prettier-ignore -->
+<Form />
 <Notes />
 ```
 
